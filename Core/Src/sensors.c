@@ -127,6 +127,10 @@ STATIC_INLINE HAL_StatusTypeDef getMapPressureByVoltages(float map, float ref, f
     ret = HAL_ERROR;
   }
 
+  if(map > 5.50f) {
+    ret = HAL_ERROR;
+  }
+
   return ret;
 }
 
